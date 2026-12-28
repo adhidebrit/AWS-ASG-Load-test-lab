@@ -1,0 +1,12 @@
+# services:
+#   hello:
+#     build: .
+services:
+  terraform:
+    build: ./terraform
+    working_dir: /workspace
+    volumes:
+      - .:/workspace
+      - ${USERPROFILE}/.aws:/root/.aws:ro
+    environment:
+      - AWS_REGION=us-east-1

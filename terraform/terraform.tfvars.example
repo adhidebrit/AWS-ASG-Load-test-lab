@@ -1,0 +1,13 @@
+# Copy to terraform.tfvars and put your real IPs
+region = "us-east-1"
+
+allowed_cidrs = [
+  "203.0.113.10/32", # laptop: curl https://checkip.amazonaws.com
+  "198.51.100.20/32" # CloudShell: same command inside CloudShell
+]
+
+# Optional
+# cpu_target           = 50
+# request_count_target = 100          # turns on the second policy
+# budget_email         = "you@example.com"
+# budget_limit_usd     = 5

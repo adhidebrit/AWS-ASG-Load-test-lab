@@ -1,0 +1,8 @@
+services:
+  loadtest:
+    build: .
+    init: true
+    environment:
+      ALB_URL: ${ALB_URL:?Set ALB_URL in the .env file}
+      DURATION: ${DURATION:-600}
+      CONCURRENCY: ${CONCURRENCY:-5}
